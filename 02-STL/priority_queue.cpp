@@ -1,0 +1,31 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+void explainPQ(){
+    priority_queue<int> pq;
+    pq.push(5); //{5}
+    pq.push(2); //{5,2}
+    pq.push(8); //{8,5,2}
+    pq.emplace(10); //{10,8,5,2}
+
+    cout<<pq.top(); //10
+
+    pq.pop(); //{8,5,2}
+    cout<<pq.top(); //8
+
+    //size,swap same as stack
+    // Minimum Heap
+    priority_queue<int,vector<int>,greater<int>>ab;
+    ab.push(5); //{5}
+    ab.push(2); //{2,5}
+    ab.push(8); //{2,5,8}
+    ab.emplace(10); //{2,5,8,10}
+
+    cout<<ab.top(); //2
+
+}
+
+int main(){
+    explainPQ();
+    return 0;
+}
