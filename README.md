@@ -8,6 +8,7 @@ My Data Structures and Algorithms practice using C++.
 - Basic Maths Solution
 - Basic Arrays
 - Basic Hashing
+- Basic Strings
 
 **Course:** Striver's A2Z DSA Course  
 **Language:** C++
