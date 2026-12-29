@@ -7,6 +7,7 @@ My Data Structures and Algorithms practice using C++.
 - C++ STL Implementation
 - Basic Maths Solution
 - Basic Arrays
+- Basic Hashing
 
 **Course:** Striver's A2Z DSA Course  
 **Language:** C++
